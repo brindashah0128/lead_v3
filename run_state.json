@@ -1,0 +1,1386 @@
+{
+  "criteria": {
+    "industry": "food",
+    "location": "Gurugram, India",
+    "role_keywords": [
+      "sales"
+    ],
+    "target_count": 3
+  },
+  "company_states_by_domain": {
+    "builtin.com": {
+      "company_domain": "builtin.com",
+      "seed_url": "https://builtin.com/companies/location/as/india/gurgaon/type/food-companies",
+      "person_email_samples": [
+        "brooke.becher@builtin.com"
+      ],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "ltfoods.com": {
+      "company_domain": "ltfoods.com",
+      "seed_url": "https://ltfoods.com/",
+      "person_email_samples": [
+        "monika.jaggia@ltfoods.com",
+        "mansha.waris@ltfoods.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Rahul Kakkar",
+          "role_hint": "LT Foods LTD (D A A W A T Basmati Rice)",
+          "source_title": "Rahul Kakkar - LT Foods LTD (D A A W A T Basmati Rice) | LinkedIn",
+          "source_snippet": "Websites. Company Website: www.ltfoods.com.",
+          "source_url": "https://in.linkedin.com/in/rahul-kakkar-279116139"
+        },
+        {
+          "full_name": "Customer Care",
+          "role_hint": null,
+          "source_title": "LT Foods",
+          "source_snippet": "ir@ltfoods.com. (Investor related queries). customercare@ltfoods.com. (Customer Care/Customer Feedback). business@ltfoods.com. (Business/ Sales related queries).",
+          "source_url": "https://ltfoods.com/"
+        },
+        {
+          "full_name": "Customer Feedback",
+          "role_hint": null,
+          "source_title": "LT Foods",
+          "source_snippet": "ir@ltfoods.com. (Investor related queries). customercare@ltfoods.com. (Customer Care/Customer Feedback). business@ltfoods.com. (Business/ Sales related queries).",
+          "source_url": "https://ltfoods.com/"
+        },
+        {
+          "full_name": "About Business Brands",
+          "role_hint": null,
+          "source_title": "Untitled",
+          "source_snippet": "monika.jaggia@ltfoods.com · 0124-3055100. Banner. Offices. UAE Office. +971 44 56 ... (Business/ Sales related queries). About Business Brands ESG Media ...",
+          "source_url": "https://ltfoods.com/contact"
+        },
+        {
+          "full_name": "Sales Meet",
+          "role_hint": null,
+          "source_title": "sales meet",
+          "source_snippet": "Sales Meet: Celebrating Success and Setting Vision In May 2024, Sales ... customercare@ltfoods.com. (Customer Care/Customer Feedback). business@ltfoods ...",
+          "source_url": "https://ltfoods.com/event/sales-meet"
+        },
+        {
+          "full_name": "Celebrating Success",
+          "role_hint": null,
+          "source_title": "sales meet",
+          "source_snippet": "Sales Meet: Celebrating Success and Setting Vision In May 2024, Sales ... customercare@ltfoods.com. (Customer Care/Customer Feedback). business@ltfoods ...",
+          "source_url": "https://ltfoods.com/event/sales-meet"
+        },
+        {
+          "full_name": "Setting Vision In May",
+          "role_hint": null,
+          "source_title": "sales meet",
+          "source_snippet": "Sales Meet: Celebrating Success and Setting Vision In May 2024, Sales ... customercare@ltfoods.com. (Customer Care/Customer Feedback). business@ltfoods ...",
+          "source_url": "https://ltfoods.com/event/sales-meet"
+        },
+        {
+          "full_name": "Media Contact For",
+          "role_hint": null,
+          "source_title": "Media Contact",
+          "source_snippet": "For media queries, please reach out to us at: Banner. Ms. Monika Chawla. Chief Corporate Development Officer. monika.jaggia@ltfoods.com · +91 9818200721.",
+          "source_url": "https://ltfoods.com/media-contact"
+        },
+        {
+          "full_name": "Monika Chawla",
+          "role_hint": null,
+          "source_title": "Media Contact",
+          "source_snippet": "For media queries, please reach out to us at: Banner. Ms. Monika Chawla. Chief Corporate Development Officer. monika.jaggia@ltfoods.com · +91 9818200721.",
+          "source_url": "https://ltfoods.com/media-contact"
+        },
+        {
+          "full_name": "Chief Corporate Development Officer",
+          "role_hint": null,
+          "source_title": "Media Contact",
+          "source_snippet": "For media queries, please reach out to us at: Banner. Ms. Monika Chawla. Chief Corporate Development Officer. monika.jaggia@ltfoods.com · +91 9818200721.",
+          "source_url": "https://ltfoods.com/media-contact"
+        },
+        {
+          "full_name": "Mother Earth",
+          "role_hint": null,
+          "source_title": "Just as you need nourishment, so does Mother Earth.",
+          "source_snippet": "customercare@ltfoods.com. (Customer Care/Customer Feedback). business@ltfoods.com. (Business/ Sales related queries). About Business Brands ESG Media ...",
+          "source_url": "https://ltfoods.com/framework"
+        }
+      ]
+    },
+    "ambitionbox.com": {
+      "company_domain": "ambitionbox.com",
+      "seed_url": "https://www.ambitionbox.com/food-and-beverages-companies-in-gurgaon",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "in.linkedin.com": {
+      "company_domain": "in.linkedin.com",
+      "seed_url": "https://in.linkedin.com/in/rohit-kapoor-99a30436",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "givaudan.com": {
+      "company_domain": "givaudan.com",
+      "seed_url": "https://www.givaudan.com/",
+      "person_email_samples": [
+        "claudia.pedretti@givaudan.com",
+        "global.recruitment@givaudan.com",
+        "kemptthal.reception@givaudan.com",
+        "justine.catala@givaudan.com",
+        "flavour.ingredients@givaudan.com",
+        "global.compliance@givaudan.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Gary Lee",
+          "role_hint": "UK Sales Manager Givaudan 'Active Beauty' .",
+          "source_title": "Gary Lee - UK Sales Manager Givaudan 'Active Beauty' . | LinkedIn",
+          "source_snippet": "UK Sales Manager Givaudan 'Active Beauty' . · Experience: Givaudan Active Beauty · Location: Greater ... Websites. Company Website: http://www.givaudan.com.",
+          "source_url": "https://uk.linkedin.com/in/gary-lee-aba75146"
+        },
+        {
+          "full_name": "In Oct",
+          "role_hint": null,
+          "source_title": "Givaudan | LinkedIn",
+          "source_snippet": "Oct 2, 2025 ... www.givaudan.com. Website: http://www.givaudan.com. Externer Link zu Givaudan. Branche: Chemische Produktion. Größe: 10.001+ Beschäftigte.",
+          "source_url": "https://ch.linkedin.com/company/givaudan"
+        },
+        {
+          "full_name": "Externer Link",
+          "role_hint": null,
+          "source_title": "Givaudan | LinkedIn",
+          "source_snippet": "Oct 2, 2025 ... www.givaudan.com. Website: http://www.givaudan.com. Externer Link zu Givaudan. Branche: Chemische Produktion. Größe: 10.001+ Beschäftigte.",
+          "source_url": "https://ch.linkedin.com/company/givaudan"
+        },
+        {
+          "full_name": "Chemische Produktion",
+          "role_hint": null,
+          "source_title": "Givaudan | LinkedIn",
+          "source_snippet": "Oct 2, 2025 ... www.givaudan.com. Website: http://www.givaudan.com. Externer Link zu Givaudan. Branche: Chemische Produktion. Größe: 10.001+ Beschäftigte.",
+          "source_url": "https://ch.linkedin.com/company/givaudan"
+        },
+        {
+          "full_name": "Aaron Gordon",
+          "role_hint": "Head of Sales",
+          "source_title": "Aaron Gordon - Head of Sales - Consumer Products North America ...",
+          "source_snippet": "Head of Sales - Consumer Products North America · Experience: Givaudan · Education: Seton Hall ... Websites. Company Website: http://www.givaudan.com.",
+          "source_url": "https://www.linkedin.com/in/aaron-gordon-7a68825"
+        },
+        {
+          "full_name": "Tracey Lundquist",
+          "role_hint": "Proud to announce my new role at BAC!",
+          "source_title": "Tracey Lundquist - Proud to announce my new role at BAC! | LinkedIn",
+          "source_snippet": "... sales & marketing; the best of both worlds! I take pride in my work and never settle for anything less than great... Live, love ... http://www.givaudan.com.",
+          "source_url": "https://www.linkedin.com/in/tracey-lundquist-62062711"
+        },
+        {
+          "full_name": "Rebecca Face",
+          "role_hint": "Talent Acquisition Manager at Givaudan",
+          "source_title": "Rebecca Face - Talent Acquisition Manager at Givaudan | LinkedIn",
+          "source_snippet": "... Sales, Customer Service, Client Development, Recruiting Fulltime and Contract Recruiting ... Websites. Company Website: http://www.givaudan.com.",
+          "source_url": "https://www.linkedin.com/in/rebeccaface"
+        },
+        {
+          "full_name": "Global Marketing",
+          "role_hint": null,
+          "source_title": "Fabrice LEFEVRE - Global Marketing and Innovation Director ...",
+          "source_snippet": "... sales support, consumers insights, digital support, technical training, sales support), and support ... https://www.givaudan.com/fragrances/active-beauty.",
+          "source_url": "https://fr.linkedin.com/in/fabricelefevre/en"
+        },
+        {
+          "full_name": "Innovation Director",
+          "role_hint": null,
+          "source_title": "Fabrice LEFEVRE - Global Marketing and Innovation Director ...",
+          "source_snippet": "... sales support, consumers insights, digital support, technical training, sales support), and support ... https://www.givaudan.com/fragrances/active-beauty.",
+          "source_url": "https://fr.linkedin.com/in/fabricelefevre/en"
+        },
+        {
+          "full_name": "Milind Nerlekar",
+          "role_hint": "Sales Head at Givaudan",
+          "source_title": "Milind Nerlekar - Sales Head at Givaudan | LinkedIn",
+          "source_snippet": "Sales Head at Givaudan · Specialties: - Business Development - Product Management - Sales ... http://www.givaudan.com.",
+          "source_url": "https://in.linkedin.com/in/milind-nerlekar-68189a15"
+        },
+        {
+          "full_name": "Devopriyo Chakravarty",
+          "role_hint": "Commercial Director at Givaudan South ...",
+          "source_title": "Devopriyo Chakravarty - Commercial Director at Givaudan South ...",
+          "source_snippet": "Specialties: Business Development, Sales, Key Account Management, Sales and Distribution, Business Management ... http://givaudan.com.",
+          "source_url": "https://in.linkedin.com/in/dchakravarty"
+        },
+        {
+          "full_name": "Greg Adamson Nov",
+          "role_hint": null,
+          "source_title": "Head of global RAPS AB&FIB | Greg Adamson",
+          "source_snippet": "Nov 21, 2024 ... Head of global RAPS AB&FIB jobs.givaudan.com ... Sales · Retail & Merchandising · Science · Supply Chain Management ...",
+          "source_url": "https://www.linkedin.com/posts/greg-adamson-06780a15_head-of-global-raps-abfib-activity-7265426661993500673-Hqj2"
+        },
+        {
+          "full_name": "Supply Chain Management",
+          "role_hint": null,
+          "source_title": "Head of global RAPS AB&FIB | Greg Adamson",
+          "source_snippet": "Nov 21, 2024 ... Head of global RAPS AB&FIB jobs.givaudan.com ... Sales · Retail & Merchandising · Science · Supply Chain Management ...",
+          "source_url": "https://www.linkedin.com/posts/greg-adamson-06780a15_head-of-global-raps-abfib-activity-7265426661993500673-Hqj2"
+        },
+        {
+          "full_name": "Ali Tahseen",
+          "role_hint": "Regional CFO, North America at Givaudan",
+          "source_title": "Ali Tahseen - Regional CFO, North America at Givaudan | LinkedIn",
+          "source_snippet": "Operational audits areas including supply chain, sales, marketing, technical and human resource division. ... http://www.givaudan.com.",
+          "source_url": "https://www.linkedin.com/in/alitahseen"
+        }
+      ]
+    },
+    "careers.cargill.com": {
+      "company_domain": "careers.cargill.com",
+      "seed_url": "https://careers.cargill.com/en/location/gurgaon-jobs/23251/1269750-1270260-1270642/4",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "iff.com": {
+      "company_domain": "iff.com",
+      "seed_url": "https://www.iff.com/",
+      "person_email_samples": [
+        "investor.relations@iff.com",
+        "akiko.nakamura@iff.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "In Visit",
+          "role_hint": null,
+          "source_title": "IFF | LinkedIn",
+          "source_snippet": "Visit us at www.iff.com to learn how our real-deal experts approach work ... Sales Manager jobs. 310,050 open jobs · Salesperson jobs. 172,678 open jobs ...",
+          "source_url": "https://www.linkedin.com/company/iff"
+        },
+        {
+          "full_name": "Sales Manager",
+          "role_hint": null,
+          "source_title": "IFF | LinkedIn",
+          "source_snippet": "Visit us at www.iff.com to learn how our real-deal experts approach work ... Sales Manager jobs. 310,050 open jobs · Salesperson jobs. 172,678 open jobs ...",
+          "source_url": "https://www.linkedin.com/company/iff"
+        },
+        {
+          "full_name": "Announces Sale",
+          "role_hint": null,
+          "source_title": "IFF Announces Sale of Microbial Control Business | International ...",
+          "source_snippet": "Aug 23, 2021 ... IFF Announces Sale of Microbial Control Business ir.iff.com. 15 3 Comments · Like Comment. Share.",
+          "source_url": "https://www.linkedin.com/posts/celia-kanoui_iff-announces-sale-of-microbial-control-business-activity-6835814055882584064-7TBK"
+        },
+        {
+          "full_name": "Microbial Control Business",
+          "role_hint": null,
+          "source_title": "IFF Announces Sale of Microbial Control Business | International ...",
+          "source_snippet": "Aug 23, 2021 ... IFF Announces Sale of Microbial Control Business ir.iff.com. 15 3 Comments · Like Comment. Share.",
+          "source_url": "https://www.linkedin.com/posts/celia-kanoui_iff-announces-sale-of-microbial-control-business-activity-6835814055882584064-7TBK"
+        },
+        {
+          "full_name": "Like Comment",
+          "role_hint": null,
+          "source_title": "IFF Announces Sale of Microbial Control Business | International ...",
+          "source_snippet": "Aug 23, 2021 ... IFF Announces Sale of Microbial Control Business ir.iff.com. 15 3 Comments · Like Comment. Share.",
+          "source_url": "https://www.linkedin.com/posts/celia-kanoui_iff-announces-sale-of-microbial-control-business-activity-6835814055882584064-7TBK"
+        },
+        {
+          "full_name": "Pharma Solutions Business",
+          "role_hint": null,
+          "source_title": "IFF Announces Sale of its Pharma Solutions Business to Roquette ...",
+          "source_snippet": "Mar 19, 2024 ... ir.iff.com. 867 4 Comments · Like Comment. Share. Copy; LinkedIn ... sales and marketing, and the Import & export business of Fi & Hi & Ni ...",
+          "source_url": "https://www.linkedin.com/posts/iff_iff-announces-sale-of-its-pharma-solutions-activity-7175805054082240513-Xo31"
+        },
+        {
+          "full_name": "Rich Kellen",
+          "role_hint": null,
+          "source_title": "Home | Rich Kellen | 142 comments",
+          "source_snippet": "Nov 30, 2024 ... ... (IFF.com). I am super excited to work with @VicVerma, EVP & CIO, and ... Sales · Retail & Merchandising · Science · Supply Chain Management ...",
+          "source_url": "https://www.linkedin.com/posts/rkellen_iff-world-leader-in-food-beverage-health-activity-7268634890298908672-BJzJ"
+        },
+        {
+          "full_name": "Supply Chain Management",
+          "role_hint": null,
+          "source_title": "Home | Rich Kellen | 142 comments",
+          "source_snippet": "Nov 30, 2024 ... ... (IFF.com). I am super excited to work with @VicVerma, EVP & CIO, and ... Sales · Retail & Merchandising · Science · Supply Chain Management ...",
+          "source_url": "https://www.linkedin.com/posts/rkellen_iff-world-leader-in-food-beverage-health-activity-7268634890298908672-BJzJ"
+        },
+        {
+          "full_name": "Territory Sales Manager",
+          "role_hint": null,
+          "source_title": "Tastepoint by IFF | LinkedIn",
+          "source_snippet": "... iff.com. Website: http://www.tastepoint.com. External link for Tastepoint by ... Territory Sales Manager jobs · Associate Product Manager jobs · Senior ...",
+          "source_url": "https://www.linkedin.com/company/tastepointbyiff"
+        },
+        {
+          "full_name": "Associate Product Manager",
+          "role_hint": null,
+          "source_title": "Tastepoint by IFF | LinkedIn",
+          "source_snippet": "... iff.com. Website: http://www.tastepoint.com. External link for Tastepoint by ... Territory Sales Manager jobs · Associate Product Manager jobs · Senior ...",
+          "source_url": "https://www.linkedin.com/company/tastepointbyiff"
+        },
+        {
+          "full_name": "Erik Fyrwald",
+          "role_hint": "CEO @IFF",
+          "source_title": "Erik Fyrwald - CEO @IFF | LinkedIn",
+          "source_snippet": "Various positions in production, technology, sales and marketing, and business leadership ... https://www.iff.com.",
+          "source_url": "https://www.linkedin.com/in/erik-fyrwald"
+        },
+        {
+          "full_name": "Stanislas Leclercq",
+          "role_hint": "Sales Director, Food & Beverage",
+          "source_title": "Stanislas Leclercq - Sales Director, Food & Beverage | LinkedIn",
+          "source_snippet": "Sales Director, Food & Beverage · Experience: Symrise AG · Education: ISA Lille · Location: Oakville · 500+ connections on LinkedIn. View ... www.iff.com.",
+          "source_url": "https://ca.linkedin.com/in/stanislas-leclercq-2964884"
+        },
+        {
+          "full_name": "Taura Natural Ingredients",
+          "role_hint": "LinkedIn",
+          "source_title": "Taura Natural Ingredients | LinkedIn",
+          "source_snippet": "Aug 1, 2012 ... Learn more: https://www.iff.com/taura/ #Innovation #Confectionery #FruitSolutions #IngredientsxIFF ... Sales Manager jobs. LinkedIn © 2025 ...",
+          "source_url": "https://www.linkedin.com/company/taura-natural-ingredients"
+        },
+        {
+          "full_name": "Pauel Fokin",
+          "role_hint": "Senior Vice President for BioProcess Production ...",
+          "source_title": "Pauel Fokin - Senior Vice President for BioProcess Production ...",
+          "source_snippet": "Commercial Vice President of the Pharma Solutions Division responsible for global sales and applications development. ... https://animalnutrition.iff.com/.",
+          "source_url": "https://www.linkedin.com/in/pauel-fokin-1651644"
+        },
+        {
+          "full_name": "Names New President",
+          "role_hint": null,
+          "source_title": "IFF Names New President of Nourish and Introduces Leadership ...",
+          "source_snippet": "Jun 22, 2023 ... ... iff.com · 927 198 Comments · Like Comment. Share. Copy; LinkedIn ... Sales · Retail & Merchandising · Science · Supply Chain Management · Future ...",
+          "source_url": "https://www.linkedin.com/posts/yuvraj-arora-aa33182_iff-names-new-president-of-nourish-and-introduces-activity-7077723904210829312-p38z"
+        },
+        {
+          "full_name": "Introduces Leadership",
+          "role_hint": null,
+          "source_title": "IFF Names New President of Nourish and Introduces Leadership ...",
+          "source_snippet": "Jun 22, 2023 ... ... iff.com · 927 198 Comments · Like Comment. Share. Copy; LinkedIn ... Sales · Retail & Merchandising · Science · Supply Chain Management · Future ...",
+          "source_url": "https://www.linkedin.com/posts/yuvraj-arora-aa33182_iff-names-new-president-of-nourish-and-introduces-activity-7077723904210829312-p38z"
+        }
+      ]
+    },
+    "cargill.com": {
+      "company_domain": "cargill.com",
+      "seed_url": "https://www.cargill.com/",
+      "person_email_samples": [
+        "consumer_affairs@cargill.com",
+        "elvia_falcon@cargill.com",
+        "scarlett_lopez_baldizon@cargill.com",
+        "AP_BE_CargillChocolateBelgiumSA@cargill.com",
+        "AP_BE_CargillNV@cargill.com",
+        "CargillFSC_AccountsPayable@Cargill.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Tracking Cargill",
+          "role_hint": null,
+          "source_title": "Tracking Cargill products on e-mail | Edison Hirano posted on the ...",
+          "source_snippet": "Aug 15, 2024 ... sales@global-cargill.com Alberto De Souza Sales Manager Cargill Agricola SA Please confirm if the above is genuine e mail of Cargill. Like.",
+          "source_url": "https://www.linkedin.com/posts/edison-hirano-80309921_be-aware-of-suspicious-offers-cargill-activity-7229952171004334082-zvkY"
+        },
+        {
+          "full_name": "Edison Hirano",
+          "role_hint": null,
+          "source_title": "Tracking Cargill products on e-mail | Edison Hirano posted on the ...",
+          "source_snippet": "Aug 15, 2024 ... sales@global-cargill.com Alberto De Souza Sales Manager Cargill Agricola SA Please confirm if the above is genuine e mail of Cargill. Like.",
+          "source_url": "https://www.linkedin.com/posts/edison-hirano-80309921_be-aware-of-suspicious-offers-cargill-activity-7229952171004334082-zvkY"
+        },
+        {
+          "full_name": "Alberto De Souza Sales",
+          "role_hint": null,
+          "source_title": "Tracking Cargill products on e-mail | Edison Hirano posted on the ...",
+          "source_snippet": "Aug 15, 2024 ... sales@global-cargill.com Alberto De Souza Sales Manager Cargill Agricola SA Please confirm if the above is genuine e mail of Cargill. Like.",
+          "source_url": "https://www.linkedin.com/posts/edison-hirano-80309921_be-aware-of-suspicious-offers-cargill-activity-7229952171004334082-zvkY"
+        },
+        {
+          "full_name": "Manager Cargill Agricola",
+          "role_hint": null,
+          "source_title": "Tracking Cargill products on e-mail | Edison Hirano posted on the ...",
+          "source_snippet": "Aug 15, 2024 ... sales@global-cargill.com Alberto De Souza Sales Manager Cargill Agricola SA Please confirm if the above is genuine e mail of Cargill. Like.",
+          "source_url": "https://www.linkedin.com/posts/edison-hirano-80309921_be-aware-of-suspicious-offers-cargill-activity-7229952171004334082-zvkY"
+        },
+        {
+          "full_name": "In Jul",
+          "role_hint": null,
+          "source_title": "Cargill | LinkedIn",
+          "source_snippet": "Jul 25, 2025 ... https://www.cargill.com. External link for Cargill. Industry: Food and ... Senior Sales Enablement Manager. Click here to view Jerome ...",
+          "source_url": "https://www.linkedin.com/company/cargill"
+        },
+        {
+          "full_name": "Senior Sales Enablement Manager",
+          "role_hint": null,
+          "source_title": "Cargill | LinkedIn",
+          "source_snippet": "Jul 25, 2025 ... https://www.cargill.com. External link for Cargill. Industry: Food and ... Senior Sales Enablement Manager. Click here to view Jerome ...",
+          "source_url": "https://www.linkedin.com/company/cargill"
+        },
+        {
+          "full_name": "Carolina Tabares",
+          "role_hint": null,
+          "source_title": "Carolina Tabares, MBA - Director, General Manager Sales ...",
+          "source_snippet": "... Sales, Marketing, Ops, Supply Chain, Purchansing, Logistics, Finance, Pricing, Costing ... http://www.cargill.com. Company Website: www.piattoict.com.",
+          "source_url": "https://www.linkedin.com/in/carolina-tabares-mba-2742935"
+        },
+        {
+          "full_name": "General Manager Sales",
+          "role_hint": null,
+          "source_title": "Carolina Tabares, MBA - Director, General Manager Sales ...",
+          "source_snippet": "... Sales, Marketing, Ops, Supply Chain, Purchansing, Logistics, Finance, Pricing, Costing ... http://www.cargill.com. Company Website: www.piattoict.com.",
+          "source_url": "https://www.linkedin.com/in/carolina-tabares-mba-2742935"
+        },
+        {
+          "full_name": "Supply Chain",
+          "role_hint": null,
+          "source_title": "Carolina Tabares, MBA - Director, General Manager Sales ...",
+          "source_snippet": "... Sales, Marketing, Ops, Supply Chain, Purchansing, Logistics, Finance, Pricing, Costing ... http://www.cargill.com. Company Website: www.piattoict.com.",
+          "source_url": "https://www.linkedin.com/in/carolina-tabares-mba-2742935"
+        },
+        {
+          "full_name": "Company Website",
+          "role_hint": null,
+          "source_title": "Carolina Tabares, MBA - Director, General Manager Sales ...",
+          "source_snippet": "... Sales, Marketing, Ops, Supply Chain, Purchansing, Logistics, Finance, Pricing, Costing ... http://www.cargill.com. Company Website: www.piattoict.com.",
+          "source_url": "https://www.linkedin.com/in/carolina-tabares-mba-2742935"
+        },
+        {
+          "full_name": "Luis Antonio Rangel",
+          "role_hint": "Commodity Price Risk Management",
+          "source_title": "Luis Antonio Rangel - Commodity Price Risk Management | LinkedIn",
+          "source_snippet": "... sales. · Experience: Cargill · Location: Wayzata · 500+ connections on LinkedIn. View Luis Antonio Rangel's ... cargill.com/price-risk/risk-management-ome.",
+          "source_url": "https://www.linkedin.com/in/larangel"
+        },
+        {
+          "full_name": "Sales Operations Business Analyst",
+          "role_hint": null,
+          "source_title": "Sales Operations Business Analyst at Cargill | Matt Karpinko",
+          "source_snippet": "Apr 22, 2024 ... Reach out if you have any questions! Sales Operations Business Analyst at Cargill careers.cargill.com.",
+          "source_url": "https://www.linkedin.com/posts/mattkarpinko_sales-operations-business-analyst-at-cargill-activity-7188334147776442369-G16Z"
+        },
+        {
+          "full_name": "Matt Karpinko Apr",
+          "role_hint": null,
+          "source_title": "Sales Operations Business Analyst at Cargill | Matt Karpinko",
+          "source_snippet": "Apr 22, 2024 ... Reach out if you have any questions! Sales Operations Business Analyst at Cargill careers.cargill.com.",
+          "source_url": "https://www.linkedin.com/posts/mattkarpinko_sales-operations-business-analyst-at-cargill-activity-7188334147776442369-G16Z"
+        },
+        {
+          "full_name": "Michael Klapperich",
+          "role_hint": "Global Business Development Manager and ...",
+          "source_title": "Michael Klapperich - Global Business Development Manager and ...",
+          "source_snippet": "Global Business Development Manager and N.A. Sales Director at Cargill · Experience: Cargill · Location: Omaha · 495 connections on LinkedIn ... www.cargill.com.",
+          "source_url": "https://www.linkedin.com/in/michael-klapperich-a55bba6"
+        },
+        {
+          "full_name": "Jody Whitmore",
+          "role_hint": "Regional Dairy Sales Leader at Cargill Animal ...",
+          "source_title": "Jody Whitmore - Regional Dairy Sales Leader at Cargill Animal ...",
+          "source_snippet": "Dairy Sales Manager. Cargill. Jan 2003 - Present 23 years. Work with Cargill Dairy Consultants, Technical ... Websites. Company Website: http://Cargill.com.",
+          "source_url": "https://www.linkedin.com/in/jody-whitmore-2903b78a"
+        },
+        {
+          "full_name": "Indonesia Receives",
+          "role_hint": null,
+          "source_title": "Cargill in Indonesia Receives the Best Companies to Work for In ...",
+          "source_snippet": "May 8, 2018 ... ... cargill.com. 93 3 Comments · Like Comment. Share. Copy; LinkedIn ... Sales · Retail & Merchandising · Science · Supply Chain Management · Future ...",
+          "source_url": "https://www.linkedin.com/posts/lu-yuan-335b833_cargill-in-indonesia-receives-the-best-companies-activity-6399852114964770816-RrfD?trk=public_profile_like_view"
+        },
+        {
+          "full_name": "Best Companies",
+          "role_hint": null,
+          "source_title": "Cargill in Indonesia Receives the Best Companies to Work for In ...",
+          "source_snippet": "May 8, 2018 ... ... cargill.com. 93 3 Comments · Like Comment. Share. Copy; LinkedIn ... Sales · Retail & Merchandising · Science · Supply Chain Management · Future ...",
+          "source_url": "https://www.linkedin.com/posts/lu-yuan-335b833_cargill-in-indonesia-receives-the-best-companies-activity-6399852114964770816-RrfD?trk=public_profile_like_view"
+        },
+        {
+          "full_name": "Like Comment",
+          "role_hint": null,
+          "source_title": "Cargill in Indonesia Receives the Best Companies to Work for In ...",
+          "source_snippet": "May 8, 2018 ... ... cargill.com. 93 3 Comments · Like Comment. Share. Copy; LinkedIn ... Sales · Retail & Merchandising · Science · Supply Chain Management · Future ...",
+          "source_url": "https://www.linkedin.com/posts/lu-yuan-335b833_cargill-in-indonesia-receives-the-best-companies-activity-6399852114964770816-RrfD?trk=public_profile_like_view"
+        },
+        {
+          "full_name": "Supply Chain Management",
+          "role_hint": null,
+          "source_title": "Cargill in Indonesia Receives the Best Companies to Work for In ...",
+          "source_snippet": "May 8, 2018 ... ... cargill.com. 93 3 Comments · Like Comment. Share. Copy; LinkedIn ... Sales · Retail & Merchandising · Science · Supply Chain Management · Future ...",
+          "source_url": "https://www.linkedin.com/posts/lu-yuan-335b833_cargill-in-indonesia-receives-the-best-companies-activity-6399852114964770816-RrfD?trk=public_profile_like_view"
+        },
+        {
+          "full_name": "Ryan Murdock",
+          "role_hint": "Sales Development Leader",
+          "source_title": "Ryan Murdock - Sales Development Leader | LinkedIn",
+          "source_snippet": "Sales leader and Sales Operations Leader role within Cargill's Animal Nutrition Business. ... http://Cargill.com.",
+          "source_url": "https://www.linkedin.com/in/ryanamurdock"
+        },
+        {
+          "full_name": "Jose Lorenzo",
+          "role_hint": "Cargill",
+          "source_title": "Jose Lorenzo - Cargill | LinkedIn",
+          "source_snippet": "Websites. Company Website: http://www.cargill.com.",
+          "source_url": "https://www.linkedin.com/in/jose-lorenzo-0b480a32"
+        }
+      ]
+    },
+    "mars.com": {
+      "company_domain": "mars.com",
+      "seed_url": "https://www.mars.com/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "mccormickcorporation.com": {
+      "company_domain": "mccormickcorporation.com",
+      "seed_url": "https://www.mccormickcorporation.com/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "sundropbrands.com": {
+      "company_domain": "sundropbrands.com",
+      "seed_url": "https://www.sundropbrands.com/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "careers.mccain.com": {
+      "company_domain": "careers.mccain.com",
+      "seed_url": "https://careers.mccain.com/us/en/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "sgs.com": {
+      "company_domain": "sgs.com",
+      "seed_url": "https://www.sgs.com/en-in",
+      "person_email_samples": [
+        "Marie-Joelle.Bitty@sgs.com",
+        "milana.rousova@sgs.com",
+        "Fisnik.rizvanolli@sgs.com",
+        "tss.central@sgs.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Professional Services",
+          "role_hint": null,
+          "source_title": "SGS | LinkedIn",
+          "source_snippet": "http://www.sgs.com. External link for SGS. Industry: Professional Services ... Sales Manager jobs · Chemistry Specialist jobs · Software Engineer jobs ...",
+          "source_url": "https://www.linkedin.com/company/sgs"
+        },
+        {
+          "full_name": "Sales Manager",
+          "role_hint": null,
+          "source_title": "SGS | LinkedIn",
+          "source_snippet": "http://www.sgs.com. External link for SGS. Industry: Professional Services ... Sales Manager jobs · Chemistry Specialist jobs · Software Engineer jobs ...",
+          "source_url": "https://www.linkedin.com/company/sgs"
+        },
+        {
+          "full_name": "Chemistry Specialist",
+          "role_hint": null,
+          "source_title": "SGS | LinkedIn",
+          "source_snippet": "http://www.sgs.com. External link for SGS. Industry: Professional Services ... Sales Manager jobs · Chemistry Specialist jobs · Software Engineer jobs ...",
+          "source_url": "https://www.linkedin.com/company/sgs"
+        },
+        {
+          "full_name": "Software Engineer",
+          "role_hint": null,
+          "source_title": "SGS | LinkedIn",
+          "source_snippet": "http://www.sgs.com. External link for SGS. Industry: Professional Services ... Sales Manager jobs · Chemistry Specialist jobs · Software Engineer jobs ...",
+          "source_url": "https://www.linkedin.com/company/sgs"
+        },
+        {
+          "full_name": "Gregory Jacobson",
+          "role_hint": "SGS",
+          "source_title": "Gregory Jacobson - SGS | LinkedIn",
+          "source_snippet": "May 14, 2016 ... Experienced sales director with a demonstrated history of working in the international… · ... Websites. Company Website: www.sgs.com.",
+          "source_url": "https://www.linkedin.com/in/gregory-jacobson"
+        },
+        {
+          "full_name": "Meet Marco Zema",
+          "role_hint": null,
+          "source_title": "Meet Marco Zema, Our New Technical Sales Engineer for Italy! We ...",
+          "source_snippet": "Feb 12, 2024 ... ... ahead! For any gas analysis challenge feel free to reach out at marco.zema@sgs.com or it.gas.info@sgs.com.",
+          "source_url": "https://www.linkedin.com/posts/gas-analysis-services_meet-marco-zema-our-new-technical-sales-activity-7162837800227123200-4io6"
+        },
+        {
+          "full_name": "Our New Technical Sales",
+          "role_hint": null,
+          "source_title": "Meet Marco Zema, Our New Technical Sales Engineer for Italy! We ...",
+          "source_snippet": "Feb 12, 2024 ... ... ahead! For any gas analysis challenge feel free to reach out at marco.zema@sgs.com or it.gas.info@sgs.com.",
+          "source_url": "https://www.linkedin.com/posts/gas-analysis-services_meet-marco-zema-our-new-technical-sales-activity-7162837800227123200-4io6"
+        },
+        {
+          "full_name": "In Reach",
+          "role_hint": null,
+          "source_title": "Brightsight | LinkedIn",
+          "source_snippet": "Reach out to Marthinus via brs.sales@sgs.com. No alternative text description for this image. 155 19 Comments · Like Comment Share. View organization page for ...",
+          "source_url": "https://www.linkedin.com/company/brightsight"
+        },
+        {
+          "full_name": "Like Comment Share",
+          "role_hint": null,
+          "source_title": "Brightsight | LinkedIn",
+          "source_snippet": "Reach out to Marthinus via brs.sales@sgs.com. No alternative text description for this image. 155 19 Comments · Like Comment Share. View organization page for ...",
+          "source_url": "https://www.linkedin.com/company/brightsight"
+        },
+        {
+          "full_name": "Barney Smith",
+          "role_hint": "Delivering quick turnarounds on PFAS Analysis ...",
+          "source_title": "Barney Smith - Delivering quick turnarounds on PFAS Analysis ...",
+          "source_snippet": "Delivering quick turnarounds on PFAS Analysis barney.smith@sgs.com · I've been in sales and business development for a while now, and worked almost ...",
+          "source_url": "https://uk.linkedin.com/in/barneysmith"
+        },
+        {
+          "full_name": "Jennifer Buckley",
+          "role_hint": "Senior Global Marketing Manager at SGS",
+          "source_title": "Jennifer Buckley - Senior Global Marketing Manager at SGS | LinkedIn",
+          "source_snippet": "Fluidity working with sales, regulatory affairs, research and development, operations and third-party agencies. Holds US ... http://www.sgs.com/foodsafety.",
+          "source_url": "https://www.linkedin.com/in/jennifersbuckley"
+        },
+        {
+          "full_name": "Business Development Manager",
+          "role_hint": null,
+          "source_title": "‏Simon S Suresh‏ - ‏Sales & Business Development Manager @ SGS ...",
+          "source_snippet": "Sales & Business Development Manager @ SGS | MBA in Marketing‏ · ‏At SGS, my focus as Business Development Manager encompasses ... http://www.sgs.com.",
+          "source_url": "https://om.linkedin.com/in/simon-s-suresh-a78a3925"
+        },
+        {
+          "full_name": "Cindy Haight",
+          "role_hint": "Regional Sales Manager",
+          "source_title": "Cindy Haight - Regional Sales Manager - Eastern US | LinkedIn",
+          "source_snippet": "... Governance Awareness Training. SGS Academy. Issued May 2022. Credential ID Certificate 71919794 / 159677932. Websites. Company Website: learning.sgs.com/us.",
+          "source_url": "https://www.linkedin.com/in/cindyhaight"
+        },
+        {
+          "full_name": "Scott Nesson",
+          "role_hint": "Director Sales, Business Development Hardlines ...",
+          "source_title": "Scott Nesson - Director Sales, Business Development Hardlines ...",
+          "source_snippet": "New York - Key Account - Developed retail sales program, expanding branded battery sales, exceeding region sales quota. ... http://www.sgs.com.",
+          "source_url": "https://www.linkedin.com/in/scottnesson"
+        },
+        {
+          "full_name": "Business Development",
+          "role_hint": null,
+          "source_title": "Daniel N. Mitroi, PhD, MBA - Business Development | Search ...",
+          "source_snippet": "https://www.sgs.com/en-us/our-services/health-and-nutrition/…",
+          "source_url": "https://www.linkedin.com/in/danielmitroi"
+        }
+      ]
+    },
+    "nestle.in": {
+      "company_domain": "nestle.in",
+      "seed_url": "https://www.nestle.in/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "compass-group.co.in": {
+      "company_domain": "compass-group.co.in",
+      "seed_url": "https://compass-group.co.in/",
+      "person_email_samples": [
+        "dipanshu.roy@compass-group.co.in",
+        "Sameer.Bhardwaj@compass-group.co.in"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Compass Group India",
+          "role_hint": "LinkedIn",
+          "source_title": "Compass Group India | LinkedIn",
+          "source_snippet": "http://www.compass-group.co.in/. External link for Compass Group India ... Sales Manager jobs. 15,201 open jobs · Human Resources Executive jobs. 1,134 open ...",
+          "source_url": "https://in.linkedin.com/company/compass-group-india-pvt-ltd"
+        },
+        {
+          "full_name": "Saturday Address",
+          "role_hint": null,
+          "source_title": "#compassindia #careers #jobsearch #nowhiring #walkininterviews ...",
+          "source_snippet": "Apr 1, 2024 ... ... compass-group.co.in and vidushi.bhadoria@compass-group.co.in. Date: 6th April, Saturday Address: Compass Group, 7th Floor, Tower B3, Spaze I ...",
+          "source_url": "https://www.linkedin.com/posts/compass-group-india-pvt-ltd_compassindia-careers-jobsearch-activity-7180820225490128896-ZXPe"
+        },
+        {
+          "full_name": "Compass Group",
+          "role_hint": null,
+          "source_title": "#compassindia #careers #jobsearch #nowhiring #walkininterviews ...",
+          "source_snippet": "Apr 1, 2024 ... ... compass-group.co.in and vidushi.bhadoria@compass-group.co.in. Date: 6th April, Saturday Address: Compass Group, 7th Floor, Tower B3, Spaze I ...",
+          "source_url": "https://www.linkedin.com/posts/compass-group-india-pvt-ltd_compassindia-careers-jobsearch-activity-7180820225490128896-ZXPe"
+        },
+        {
+          "full_name": "Supply Chain Management",
+          "role_hint": null,
+          "source_title": "#compassindia #careers #jobsearch #nowhiring #walkininterviews ...",
+          "source_snippet": "Apr 11, 2024 ... ... compass-group.co.in and vidushi.bhadoria@compass-group.co.in. Date ... Sales · Retail & Merchandising · Science · Supply Chain Management ...",
+          "source_url": "https://www.linkedin.com/posts/compass-group-india-pvt-ltd_compassindia-careers-jobsearch-activity-7184135695827890177-g7tW"
+        },
+        {
+          "full_name": "Faraz Makhani",
+          "role_hint": "Regional Lead",
+          "source_title": "Faraz Makhani - Regional Lead - Client Solutions - Food Services at ...",
+          "source_snippet": "- Work with the Sales Head and Regional Sales Team to develop and grow the sales pipeline to consistently meet revenue goals. ... http://www.compass-group.co.in.",
+          "source_url": "https://in.linkedin.com/in/faraz-makhani-59735821"
+        },
+        {
+          "full_name": "Compass Group India If",
+          "role_hint": null,
+          "source_title": "Compass Group India",
+          "source_snippet": "If you come across such incidents, please report them immediately to info@compass-group.co.in. Compass Group India is not responsible for any loss, damage ...",
+          "source_url": "https://compass-group.co.in/"
+        },
+        {
+          "full_name": "Compass Group Email",
+          "role_hint": null,
+          "source_title": "Compass Group Email ID Format | Official Contacts",
+          "source_snippet": "The Compass Group Email ID Format is name@compass-group.co.in. This company ... You can send emails to the CXO, CFO Contact, Sales Head, Managing ...",
+          "source_url": "https://www.salezshark.com/company/compass-group"
+        },
+        {
+          "full_name": "Official Contacts The Compass",
+          "role_hint": null,
+          "source_title": "Compass Group Email ID Format | Official Contacts",
+          "source_snippet": "The Compass Group Email ID Format is name@compass-group.co.in. This company ... You can send emails to the CXO, CFO Contact, Sales Head, Managing ...",
+          "source_url": "https://www.salezshark.com/company/compass-group"
+        },
+        {
+          "full_name": "Group Email",
+          "role_hint": null,
+          "source_title": "Compass Group Email ID Format | Official Contacts",
+          "source_snippet": "The Compass Group Email ID Format is name@compass-group.co.in. This company ... You can send emails to the CXO, CFO Contact, Sales Head, Managing ...",
+          "source_url": "https://www.salezshark.com/company/compass-group"
+        },
+        {
+          "full_name": "Sales Head",
+          "role_hint": null,
+          "source_title": "Compass Group Email ID Format | Official Contacts",
+          "source_snippet": "The Compass Group Email ID Format is name@compass-group.co.in. This company ... You can send emails to the CXO, CFO Contact, Sales Head, Managing ...",
+          "source_url": "https://www.salezshark.com/company/compass-group"
+        },
+        {
+          "full_name": "Subroto Gupta",
+          "role_hint": null,
+          "source_title": "Bringing a Taste of Wellness to Workstations - Subroto Gupta ...",
+          "source_snippet": "Feb 26, 2021 ... https://compass-group.co.in/trends-and-insights/reimagine-workplace ... sales, marketing, operations and innovation programs in large B2B and B2C ...",
+          "source_url": "https://journals.sagepub.com/doi/abs/10.1177/2631454120979770"
+        },
+        {
+          "full_name": "Compass Group India Email",
+          "role_hint": null,
+          "source_title": "Compass Group India Email Format | compass-group.co.in Emails",
+          "source_snippet": "jdoe@compass-group.co.in) and [first][last] (ex. janedoe@compass-group.co.in) ... Don't let bounces and poor deliverability hurt your sales and marketing campaigns ...",
+          "source_url": "https://rocketreach.co/compass-group-india-email-format_b5de8ab0f42e4e51"
+        },
+        {
+          "full_name": "Compass Group India Support",
+          "role_hint": null,
+          "source_title": "Compass Group India Support Services Pvt - Overview, News ...",
+          "source_snippet": "View Compass Group India Support Services Pvt (www.compass-group.co.in) location in Haryana, India , revenue, industry and description.",
+          "source_url": "https://www.zoominfo.com/c/compass-group-india-support-services-pvt-ltd/1154307888"
+        },
+        {
+          "full_name": "Services Pvt",
+          "role_hint": null,
+          "source_title": "Compass Group India Support Services Pvt - Overview, News ...",
+          "source_snippet": "View Compass Group India Support Services Pvt (www.compass-group.co.in) location in Haryana, India , revenue, industry and description.",
+          "source_url": "https://www.zoominfo.com/c/compass-group-india-support-services-pvt-ltd/1154307888"
+        },
+        {
+          "full_name": "View Compass Group India",
+          "role_hint": null,
+          "source_title": "Compass Group India Support Services Pvt - Overview, News ...",
+          "source_snippet": "View Compass Group India Support Services Pvt (www.compass-group.co.in) location in Haryana, India , revenue, industry and description.",
+          "source_url": "https://www.zoominfo.com/c/compass-group-india-support-services-pvt-ltd/1154307888"
+        },
+        {
+          "full_name": "Support Services Pvt",
+          "role_hint": null,
+          "source_title": "Compass Group India Support Services Pvt - Overview, News ...",
+          "source_snippet": "View Compass Group India Support Services Pvt (www.compass-group.co.in) location in Haryana, India , revenue, industry and description.",
+          "source_url": "https://www.zoominfo.com/c/compass-group-india-support-services-pvt-ltd/1154307888"
+        },
+        {
+          "full_name": "Total No",
+          "role_hint": null,
+          "source_title": "compass group india",
+          "source_snippet": "https://www.compass-group.co.in/. No. of Branches : 0 | Total No. of Staffs : 500 - 1000. About Employer. Compass Group plc is a British multinational contract ...",
+          "source_url": "https://www.tnprivatejobs.tn.gov.in/candidate/Home/employer_profile_single/2210119100814315"
+        },
+        {
+          "full_name": "About Employer",
+          "role_hint": null,
+          "source_title": "compass group india",
+          "source_snippet": "https://www.compass-group.co.in/. No. of Branches : 0 | Total No. of Staffs : 500 - 1000. About Employer. Compass Group plc is a British multinational contract ...",
+          "source_url": "https://www.tnprivatejobs.tn.gov.in/candidate/Home/employer_profile_single/2210119100814315"
+        },
+        {
+          "full_name": "Company Profile",
+          "role_hint": null,
+          "source_title": "COMPASS GROUP (INDIA) PRIVATE LIMITED Company Profile ...",
+          "source_snippet": "www.compass-group.co.in. ESG ranking: ESG industry average: What is D&B's ESG Ranking? Is this your business? Contact us to understand how D&B calculated ...",
+          "source_url": "https://www.dnb.com/business-directory/company-profiles.compass_group_(india)_private_limited.a7d03404dd80596498f04ee4b1bafb61.html"
+        }
+      ]
+    },
+    "investor.uber.com": {
+      "company_domain": "investor.uber.com",
+      "seed_url": "https://investor.uber.com/news-events/news/press-release-details/2020/Zomato-Acquires-Ubers-Food-Delivery-Business-in-India/default.aspx",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "reddit.com": {
+      "company_domain": "reddit.com",
+      "seed_url": "https://www.reddit.com/r/pune/comments/1fqkif0/pune_vs_gurgaon_which_city_is_better_for_working/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "f6s.com": {
+      "company_domain": "f6s.com",
+      "seed_url": "https://www.f6s.com/companies/food-beverages/india/haryana/gurgaon/co",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "dnb.com": {
+      "company_domain": "dnb.com",
+      "seed_url": "https://www.dnb.com/business-directory/company-information.food_manufacturing.in.haryana.html",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "ihg.com": {
+      "company_domain": "ihg.com",
+      "seed_url": "https://www.ihg.com/holidayinn/hotels/us/en/gurgaon/delgs/hoteldetail",
+      "person_email_samples": [
+        "Mudassir.Naqib@ihg.com",
+        "reservations.shibuya@ihg.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Kelli Orpen",
+          "role_hint": "Account Director, IHG Global Sales",
+          "source_title": "Kelli Orpen - Account Director, IHG Global Sales | LinkedIn",
+          "source_snippet": "National Group Sales (NGS) is a division of Marriott International's Global Sales. ... http://www.IHG.com.",
+          "source_url": "https://www.linkedin.com/in/kelli-orpen-6a30625"
+        },
+        {
+          "full_name": "Cecilia Bell",
+          "role_hint": null,
+          "source_title": "Cecilia Bell, DES - Events Industry Leader | Global Sales Strategic ...",
+          "source_snippet": "Events Industry Leader | Global Sales Strategic Partner | IHG Hotels & Resorts · As a seasoned Global Sales ... http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/cecilia-bell-des-1445954"
+        },
+        {
+          "full_name": "Events Industry Leader",
+          "role_hint": null,
+          "source_title": "Cecilia Bell, DES - Events Industry Leader | Global Sales Strategic ...",
+          "source_snippet": "Events Industry Leader | Global Sales Strategic Partner | IHG Hotels & Resorts · As a seasoned Global Sales ... http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/cecilia-bell-des-1445954"
+        },
+        {
+          "full_name": "Global Sales Strategic",
+          "role_hint": null,
+          "source_title": "Cecilia Bell, DES - Events Industry Leader | Global Sales Strategic ...",
+          "source_snippet": "Events Industry Leader | Global Sales Strategic Partner | IHG Hotels & Resorts · As a seasoned Global Sales ... http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/cecilia-bell-des-1445954"
+        },
+        {
+          "full_name": "Global Sales Strategic Partner",
+          "role_hint": null,
+          "source_title": "Cecilia Bell, DES - Events Industry Leader | Global Sales Strategic ...",
+          "source_snippet": "Events Industry Leader | Global Sales Strategic Partner | IHG Hotels & Resorts · As a seasoned Global Sales ... http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/cecilia-bell-des-1445954"
+        },
+        {
+          "full_name": "Global Sales",
+          "role_hint": null,
+          "source_title": "Cecilia Bell, DES - Events Industry Leader | Global Sales Strategic ...",
+          "source_snippet": "Events Industry Leader | Global Sales Strategic Partner | IHG Hotels & Resorts · As a seasoned Global Sales ... http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/cecilia-bell-des-1445954"
+        },
+        {
+          "full_name": "Jonathan Kaplan",
+          "role_hint": "Vice President, Commercial, Essentials & Suites ...",
+          "source_title": "Jonathan Kaplan - Vice President, Commercial, Essentials & Suites ...",
+          "source_snippet": "... Sales, driving market share growth, customer loyalty, and meaningful returns. Initiated the Global Sales Strategy team ... Websites. Other: www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/jonathanleekaplan"
+        },
+        {
+          "full_name": "Jin Pyen",
+          "role_hint": "Account Director",
+          "source_title": "Jin Pyen - Account Director - IHG Global Sales | LinkedIn",
+          "source_snippet": "Manage sales activity focused on the assigned client or list of clients within the automotive, retail and consumer ... Websites. Company Website: www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/jin-pyen-a3937914"
+        },
+        {
+          "full_name": "Shawn Siemers",
+          "role_hint": "Vice President",
+          "source_title": "Shawn Siemers - Vice President - Eastern Region - Franchise Sales ...",
+          "source_snippet": "Vice President - Eastern Region - Franchise Sales & Development at InterContinental Hotels Group (IHG®) ... http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/shawn-siemers"
+        },
+        {
+          "full_name": "Katie Sicairos",
+          "role_hint": "Account Director, IHG Global Sales",
+          "source_title": "Katie Sicairos - Account Director, IHG Global Sales - US ...",
+          "source_snippet": "Account Director, IHG Global Sales - US Government · Proven sales leader with 10+ years of success in hospitality account management ... www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/katiesicairos"
+        },
+        {
+          "full_name": "Mary Chomas",
+          "role_hint": "Account Director, Global Corporate Sales at IHG ...",
+          "source_title": "Mary Chomas - Account Director, Global Corporate Sales at IHG ...",
+          "source_snippet": "Senior Sales Manager. The SunBurst Resort. 1994 - Jul 1997 3 years. Sales Manager. Embassy Suites Resort ... Websites. Company Website: http://www.ihg.com.",
+          "source_url": "https://www.linkedin.com/in/mary-chomas-0aa07b4"
+        },
+        {
+          "full_name": "Quang Binh Resort By",
+          "role_hint": null,
+          "source_title": "voco Quang Binh Resort By IHG | LinkedIn",
+          "source_snippet": "Senior Sales Manager at voco Quang Binh… Click here to view Tan Tran's profile ... ihg.com Website: vocohotels.com/quangbinh . . #IHG #vocoHotels ...",
+          "source_url": "https://www.linkedin.com/company/voco-resort-quang-binh/"
+        },
+        {
+          "full_name": "In Senior Sales Manager",
+          "role_hint": null,
+          "source_title": "voco Quang Binh Resort By IHG | LinkedIn",
+          "source_snippet": "Senior Sales Manager at voco Quang Binh… Click here to view Tan Tran's profile ... ihg.com Website: vocohotels.com/quangbinh . . #IHG #vocoHotels ...",
+          "source_url": "https://www.linkedin.com/company/voco-resort-quang-binh/"
+        },
+        {
+          "full_name": "Quang Binh",
+          "role_hint": null,
+          "source_title": "voco Quang Binh Resort By IHG | LinkedIn",
+          "source_snippet": "Senior Sales Manager at voco Quang Binh… Click here to view Tan Tran's profile ... ihg.com Website: vocohotels.com/quangbinh . . #IHG #vocoHotels ...",
+          "source_url": "https://www.linkedin.com/company/voco-resort-quang-binh/"
+        },
+        {
+          "full_name": "Tan Tran",
+          "role_hint": null,
+          "source_title": "voco Quang Binh Resort By IHG | LinkedIn",
+          "source_snippet": "Senior Sales Manager at voco Quang Binh… Click here to view Tan Tran's profile ... ihg.com Website: vocohotels.com/quangbinh . . #IHG #vocoHotels ...",
+          "source_url": "https://www.linkedin.com/company/voco-resort-quang-binh/"
+        },
+        {
+          "full_name": "Kim Smith",
+          "role_hint": "Senior Leader, IHG Hotels & Resorts",
+          "source_title": "Kim Smith - Senior Leader, IHG Hotels & Resorts | Driving AI ...",
+          "source_snippet": "Lead global teams across IHG.com, IHG's mobile app, the global contact ... Responsible for leading monetization of Viewpoints.com through premium ad sales, lead ...",
+          "source_url": "https://www.linkedin.com/in/smithkim"
+        },
+        {
+          "full_name": "Ericka Spratlin",
+          "role_hint": "Account Director, IHG Global Sales",
+          "source_title": "Ericka Spratlin - Account Director, IHG Global Sales - Group Travel ...",
+          "source_snippet": "Account Director, IHG Global Sales - Group Travel Partners| Global Sales ... https://meetings.ihg.com/en/. Personal Website: http://ihgb2b.com/b2b/ihg-b2b ...",
+          "source_url": "https://www.linkedin.com/in/ericka-spratlin-ab495115"
+        }
+      ]
+    },
+    "mcg.gov.in": {
+      "company_domain": "mcg.gov.in",
+      "seed_url": "https://www.mcg.gov.in/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "perfettivanmelle.com": {
+      "company_domain": "perfettivanmelle.com",
+      "seed_url": "https://www.perfettivanmelle.com/contact-directory/sales-operations/all-locations/",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "kelloggs.com": {
+      "company_domain": "kelloggs.com",
+      "seed_url": "https://www.kelloggs.com/en-in/contact-us.html",
+      "person_email_samples": [],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    },
+    "honeywell.com": {
+      "company_domain": "honeywell.com",
+      "seed_url": "https://www.honeywell.com/in/en",
+      "person_email_samples": [
+        "neville.bachana@honeywell.com",
+        "sam.cao@honeywell.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Honeywell Building Solutions",
+          "role_hint": "LinkedIn",
+          "source_title": "Honeywell Building Solutions | LinkedIn",
+          "source_snippet": "We believe buildings should be efficient and sustainable — and that building data can guide business decisions. Website: https://buildings.honeywell.com.",
+          "source_url": "https://www.linkedin.com/company/honeywell-building-solutions-us"
+        },
+        {
+          "full_name": "In Nov",
+          "role_hint": null,
+          "source_title": "Honeywell | LinkedIn",
+          "source_snippet": "Nov 27, 2009 ... For additional information on how Honeywell processes your personal information please visit https://www.honeywell.com/privacy-statement.",
+          "source_url": "https://www.linkedin.com/company/honeywell"
+        },
+        {
+          "full_name": "Jeremy Woznicki",
+          "role_hint": "Regional Sales Leader at Honeywell",
+          "source_title": "Jeremy Woznicki - Regional Sales Leader at Honeywell | LinkedIn",
+          "source_snippet": "Responsible for leading the East Region commercial sales team to drive Sales growth, create ... Websites. Company Website: Buildingcontrols.honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/jeremy-woznicki-548a7383"
+        },
+        {
+          "full_name": "Tim Knecht",
+          "role_hint": "Federal Government Channel Sales Manager ...",
+          "source_title": "Tim Knecht - Federal Government Channel Sales Manager ...",
+          "source_snippet": "Websites. Company Website: http://www.honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/tim-knecht-46a1509"
+        },
+        {
+          "full_name": "Adrian Galindez",
+          "role_hint": "Sales Manager OEM America's @ Honeywell ...",
+          "source_title": "Adrian Galindez - Sales Manager OEM America's @ Honeywell ...",
+          "source_snippet": "Sales Manager OEM America's @ Honeywell | Driving Client Satisfaction · +25 years of experience in the commercial security and ... http://www.honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/adriangalindez"
+        },
+        {
+          "full_name": "James Romano",
+          "role_hint": "Chemical Industry",
+          "source_title": "James Romano - Chemical Industry - Digital Transformation Leader ...",
+          "source_snippet": "Websites. Portfolio: http://www.dsm.com. Portfolio: http://www.eastman.com. Company Website: www.honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/jamesromano25"
+        },
+        {
+          "full_name": "Larry Snowbarger",
+          "role_hint": "Sales Leader, Healthcare, North America ...",
+          "source_title": "Larry Snowbarger - Sales Leader, Healthcare, North America ...",
+          "source_snippet": "... sales growth and efficiency, and a best in class sales function. Direct leadership of the Field Sales teams to drive ... http://www.honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/larry-snowbarger-3bab3a13"
+        },
+        {
+          "full_name": "Honeywell Building Automation Strategy",
+          "role_hint": null,
+          "source_title": "Summer 2025 Honeywell Building Automation Strategy and M&A ...",
+          "source_snippet": "Oct 23, 2024 ... ... 30308, United States | Sales, Marketing & Sales Support jobs at Honeywell careers.honeywell.com. 30 3 Comments · Like Comment. Share. Copy",
+          "source_url": "https://www.linkedin.com/posts/samschreck_summer-2025-honeywell-building-automation-activity-7254944408146427905-ClXW"
+        },
+        {
+          "full_name": "United States",
+          "role_hint": null,
+          "source_title": "Summer 2025 Honeywell Building Automation Strategy and M&A ...",
+          "source_snippet": "Oct 23, 2024 ... ... 30308, United States | Sales, Marketing & Sales Support jobs at Honeywell careers.honeywell.com. 30 3 Comments · Like Comment. Share. Copy",
+          "source_url": "https://www.linkedin.com/posts/samschreck_summer-2025-honeywell-building-automation-activity-7254944408146427905-ClXW"
+        },
+        {
+          "full_name": "Sales Support",
+          "role_hint": null,
+          "source_title": "Summer 2025 Honeywell Building Automation Strategy and M&A ...",
+          "source_snippet": "Oct 23, 2024 ... ... 30308, United States | Sales, Marketing & Sales Support jobs at Honeywell careers.honeywell.com. 30 3 Comments · Like Comment. Share. Copy",
+          "source_url": "https://www.linkedin.com/posts/samschreck_summer-2025-honeywell-building-automation-activity-7254944408146427905-ClXW"
+        },
+        {
+          "full_name": "Like Comment",
+          "role_hint": null,
+          "source_title": "Summer 2025 Honeywell Building Automation Strategy and M&A ...",
+          "source_snippet": "Oct 23, 2024 ... ... 30308, United States | Sales, Marketing & Sales Support jobs at Honeywell careers.honeywell.com. 30 3 Comments · Like Comment. Share. Copy",
+          "source_url": "https://www.linkedin.com/posts/samschreck_summer-2025-honeywell-building-automation-activity-7254944408146427905-ClXW"
+        },
+        {
+          "full_name": "Susan Gehring",
+          "role_hint": "Solutions Sales Manager at Honeywell",
+          "source_title": "Susan Gehring - Solutions Sales Manager at Honeywell | LinkedIn",
+          "source_snippet": "Solutions Sales Manager at Honeywell · Experience: Honeywell · Education: Kansas State University · Location: Topeka · 439 ... https://www.Honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/susan-gehring"
+        },
+        {
+          "full_name": "Shaun Ralton",
+          "role_hint": "Regional Sales Manager",
+          "source_title": "Shaun Ralton - Regional Sales Manager - Honeywell Analytics ...",
+          "source_snippet": "... College, Dalkeith, Scotland UK. Technical Drawing and development, sheetmetal working and welding. 1976 - 1980. Websites. Company Website: sps.honeywell.com.",
+          "source_url": "https://www.linkedin.com/in/shaun-ralton-41594021"
+        }
+      ]
+    },
+    "oberoihotels.com": {
+      "company_domain": "oberoihotels.com",
+      "seed_url": "https://www.oberoihotels.com/hotels-in-gurgaon/",
+      "person_email_samples": [
+        "reservations.TOSH@oberoihotels.com",
+        "Reservations.Zahra@oberoihotels.com",
+        "reservation.tobi@oberoihotels.com",
+        "reservation.toli@oberoihotels.com",
+        "reservations.marrakech@oberoihotels.com",
+        "reservations.mauritius@oberoihotels.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Oberoi Hotels",
+          "role_hint": null,
+          "source_title": "Oberoi Hotels & Resorts | LinkedIn",
+          "source_snippet": "http://www.oberoihotels.com. External link for Oberoi Hotels & Resorts ... Area Sales Manager jobs. 3,441 open jobs · Event Manager jobs. 3,010 open jobs ...",
+          "source_url": "https://in.linkedin.com/company/oberoi-hotels-&-resorts"
+        },
+        {
+          "full_name": "Area Sales Manager",
+          "role_hint": null,
+          "source_title": "Oberoi Hotels & Resorts | LinkedIn",
+          "source_snippet": "http://www.oberoihotels.com. External link for Oberoi Hotels & Resorts ... Area Sales Manager jobs. 3,441 open jobs · Event Manager jobs. 3,010 open jobs ...",
+          "source_url": "https://in.linkedin.com/company/oberoi-hotels-&-resorts"
+        },
+        {
+          "full_name": "Event Manager",
+          "role_hint": null,
+          "source_title": "Oberoi Hotels & Resorts | LinkedIn",
+          "source_snippet": "http://www.oberoihotels.com. External link for Oberoi Hotels & Resorts ... Area Sales Manager jobs. 3,441 open jobs · Event Manager jobs. 3,010 open jobs ...",
+          "source_url": "https://in.linkedin.com/company/oberoi-hotels-&-resorts"
+        },
+        {
+          "full_name": "The Oberoi Udaivilas",
+          "role_hint": null,
+          "source_title": "The Oberoi Udaivilas, Udaipur Is Hiring !!! • Sales Associate • CDP ...",
+          "source_snippet": "May 14, 2024 ... The Oberoi Udaivilas, Udaipur Is Hiring !!! • Sales Associate • CDP Bakery Share Your Cv / Resume - divya@oberoihotels.com.",
+          "source_url": "https://www.linkedin.com/posts/hotel-jobs-globally_the-oberoi-udaivilas-udaipur-is-hiring-activity-7196375228640325633-ja9Y"
+        },
+        {
+          "full_name": "Udaipur Is Hiring",
+          "role_hint": null,
+          "source_title": "The Oberoi Udaivilas, Udaipur Is Hiring !!! • Sales Associate • CDP ...",
+          "source_snippet": "May 14, 2024 ... The Oberoi Udaivilas, Udaipur Is Hiring !!! • Sales Associate • CDP Bakery Share Your Cv / Resume - divya@oberoihotels.com.",
+          "source_url": "https://www.linkedin.com/posts/hotel-jobs-globally_the-oberoi-udaivilas-udaipur-is-hiring-activity-7196375228640325633-ja9Y"
+        },
+        {
+          "full_name": "Sales Associate",
+          "role_hint": null,
+          "source_title": "The Oberoi Udaivilas, Udaipur Is Hiring !!! • Sales Associate • CDP ...",
+          "source_snippet": "May 14, 2024 ... The Oberoi Udaivilas, Udaipur Is Hiring !!! • Sales Associate • CDP Bakery Share Your Cv / Resume - divya@oberoihotels.com.",
+          "source_url": "https://www.linkedin.com/posts/hotel-jobs-globally_the-oberoi-udaivilas-udaipur-is-hiring-activity-7196375228640325633-ja9Y"
+        },
+        {
+          "full_name": "Ashutosh Marballi",
+          "role_hint": "Associate Head",
+          "source_title": "Ashutosh Marballi - Associate Head - Sales | LinkedIn",
+          "source_snippet": "Associate Head - Sales · I am a hospitality sales professional having worked with leading brands ... http://www.oberoihotels.com. Company Website: http://www.",
+          "source_url": "https://in.linkedin.com/in/ashutosh-marballi-9784527"
+        },
+        {
+          "full_name": "Flavia Vinci",
+          "role_hint": null,
+          "source_title": "‏Flavia Vinci‏ - ‏Director of Sales & Marketing‏ | LinkedIn",
+          "source_snippet": "... Sales & Marketing at The Oberoi, Marrakech, I currently lead a talented team focused on ... https://www.oberoihotels.com/hotels-in-morocco-marrakech/",
+          "source_url": "https://ma.linkedin.com/in/flaviavinci"
+        },
+        {
+          "full_name": "The Oberoi",
+          "role_hint": null,
+          "source_title": "‏Flavia Vinci‏ - ‏Director of Sales & Marketing‏ | LinkedIn",
+          "source_snippet": "... Sales & Marketing at The Oberoi, Marrakech, I currently lead a talented team focused on ... https://www.oberoihotels.com/hotels-in-morocco-marrakech/",
+          "source_url": "https://ma.linkedin.com/in/flaviavinci"
+        },
+        {
+          "full_name": "Sales Management Programme",
+          "role_hint": null,
+          "source_title": "The Oberoi, Gurgaon | LinkedIn",
+          "source_snippet": "... Sales Management Programme. Having worked across multiple cities and ... oberoihotels.com #Hiring #TheOberoiGurgaon. No alternative text description ...",
+          "source_url": "https://in.linkedin.com/company/the-oberoi-gurgaon"
+        },
+        {
+          "full_name": "Sales Supervisor We",
+          "role_hint": null,
+          "source_title": "#luxuryhospitality #salesmanagement #hospitalityjobs ...",
+          "source_snippet": "Nov 14, 2025 ... ... Sales Supervisor We are looking for ITI/diploma and Hospitality ... oberoihotels.com (only shortlisted candidates will be contacted) ...",
+          "source_url": "https://www.linkedin.com/posts/anisha-vijay-39274620_luxuryhospitality-salesmanagement-hospitalityjobs-activity-7395013576597565440-chfA"
+        },
+        {
+          "full_name": "The Oberoi Group",
+          "role_hint": "LinkedIn",
+          "source_title": "The Oberoi Group | LinkedIn",
+          "source_snippet": "http://www.oberoihotels.com. External link for The Oberoi Group. Industry ... Sales Analyst jobs. 5,549 open jobs · Investment Banking Analyst jobs. 1,674 ...",
+          "source_url": "https://in.linkedin.com/company/the-oberoi-group"
+        },
+        {
+          "full_name": "Imran Sultan",
+          "role_hint": "Executive Vice President",
+          "source_title": "Imran Sultan - Executive Vice President-Hospitality at USK Capital ...",
+          "source_snippet": "Websites. Company Website: http://www.oberoihotels.com. Company Website: http://www.tridenthotels.com.",
+          "source_url": "https://in.linkedin.com/in/imran-sultan-454a5b18"
+        }
+      ]
+    },
+    "agilent.com": {
+      "company_domain": "agilent.com",
+      "seed_url": "https://www.agilent.com/en/contact-us/india",
+      "person_email_samples": [
+        "data-protection.officer@agilent.com",
+        "order.fr@agilent.com",
+        "customercare_italy@agilent.com",
+        "order.de@agilent.com",
+        "diagnosticstechsupport.france@agilent.com",
+        "genomics_tech_europe@agilent.com"
+      ],
+      "learned_email_patterns_ranked": [
+        "first.last",
+        "firstl",
+        "flast",
+        "first.last2"
+      ],
+      "people_candidates": [
+        {
+          "full_name": "Padraig Mc",
+          "role_hint": null,
+          "source_title": "Padraig McDonnell - President and CEO | LinkedIn",
+          "source_snippet": "Senior Sales Director (Service Sales) EMEAI. Agilent Technologies. Mar 2011 - Apr 2013 2 years 2 months. Cork. Responsible for ... http://www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/padraig-mcdonnell-b9103523"
+        },
+        {
+          "full_name": "In Senior Sales Director",
+          "role_hint": null,
+          "source_title": "Padraig McDonnell - President and CEO | LinkedIn",
+          "source_snippet": "Senior Sales Director (Service Sales) EMEAI. Agilent Technologies. Mar 2011 - Apr 2013 2 years 2 months. Cork. Responsible for ... http://www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/padraig-mcdonnell-b9103523"
+        },
+        {
+          "full_name": "Service Sales",
+          "role_hint": null,
+          "source_title": "Padraig McDonnell - President and CEO | LinkedIn",
+          "source_snippet": "Senior Sales Director (Service Sales) EMEAI. Agilent Technologies. Mar 2011 - Apr 2013 2 years 2 months. Cork. Responsible for ... http://www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/padraig-mcdonnell-b9103523"
+        },
+        {
+          "full_name": "Agilent Technologies",
+          "role_hint": null,
+          "source_title": "Padraig McDonnell - President and CEO | LinkedIn",
+          "source_snippet": "Senior Sales Director (Service Sales) EMEAI. Agilent Technologies. Mar 2011 - Apr 2013 2 years 2 months. Cork. Responsible for ... http://www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/padraig-mcdonnell-b9103523"
+        },
+        {
+          "full_name": "Bryan Lavery",
+          "role_hint": "Sales Representative at Agilent Technologies ...",
+          "source_title": "Bryan Lavery - Sales Representative at Agilent Technologies ...",
+          "source_snippet": "Sales Representative at ... Limited working proficiency. Websites. Company Website: http://www.metabolomics-lab.com. Company Website: http://www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/bryan-lavery-0a662121"
+        },
+        {
+          "full_name": "Ted Pearson",
+          "role_hint": "Associate Vice President, Global Inside Sales and ...",
+          "source_title": "Ted Pearson - Associate Vice President, Global Inside Sales and ...",
+          "source_snippet": "... agilent.com. · Experience: Agilent Technologies · Education: Memorial University of Newfoundland · Location: Orlando · 500+ connections on LinkedIn. View ...",
+          "source_url": "https://www.linkedin.com/in/ted-pearson-a0ba50151"
+        },
+        {
+          "full_name": "Christopher Colangelo",
+          "role_hint": "Sales & Strategy Leader",
+          "source_title": "Christopher Colangelo | Sales & Strategy Leader | LinkedIn - LinkedIn",
+          "source_snippet": "Entrepreneurial Scientist | Biopharma Executive | Sales & Strategy Leader | Empowering Teams to Advance Solutions for Human Health ... www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/cmcolangelo"
+        },
+        {
+          "full_name": "Elica Dhundia Mc",
+          "role_hint": null,
+          "source_title": "Elica Dhundia McCarthy - Agilent Technologies | LinkedIn",
+          "source_snippet": "Consistent top-performing sales professional with selling experience in pharmaceutical… · ... Websites. Company Website: https://www.agilent.com/en/products/ ...",
+          "source_url": "https://www.linkedin.com/in/elica-dhundia-mccarthy-5902116"
+        },
+        {
+          "full_name": "In Consistent",
+          "role_hint": null,
+          "source_title": "Elica Dhundia McCarthy - Agilent Technologies | LinkedIn",
+          "source_snippet": "Consistent top-performing sales professional with selling experience in pharmaceutical… · ... Websites. Company Website: https://www.agilent.com/en/products/ ...",
+          "source_url": "https://www.linkedin.com/in/elica-dhundia-mccarthy-5902116"
+        },
+        {
+          "full_name": "Company Website",
+          "role_hint": null,
+          "source_title": "Elica Dhundia McCarthy - Agilent Technologies | LinkedIn",
+          "source_snippet": "Consistent top-performing sales professional with selling experience in pharmaceutical… · ... Websites. Company Website: https://www.agilent.com/en/products/ ...",
+          "source_url": "https://www.linkedin.com/in/elica-dhundia-mccarthy-5902116"
+        },
+        {
+          "full_name": "Lone Star District Sales",
+          "role_hint": null,
+          "source_title": "André Luis dos Santos - Lone Star District Sales Manager at Agilent ...",
+          "source_snippet": "Lone Star District Sales Manager at Agilent Technologies · • Strong background in sales ... http://www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/andresantos2019"
+        },
+        {
+          "full_name": "Gina Douget",
+          "role_hint": "Account Manager for Chromatography Supplies ...",
+          "source_title": "Gina Douget - Account Manager for Chromatography Supplies ...",
+          "source_snippet": "Account Manager for Chromatography Supplies & Consumables @ Agilent Technologies / Gina.douget@Agilent.com ... sales, sample prep, and chromatography to ...",
+          "source_url": "https://www.linkedin.com/in/ginadouget"
+        },
+        {
+          "full_name": "Heather Reece",
+          "role_hint": "MBA",
+          "source_title": "Heather Reece - MBA | National Enterprise Account Manager at ...",
+          "source_snippet": "... sales and support for Agilent Technologies' Strategic National Accounts, supporting local Account Managers and driving these ... https://www.agilent.com/",
+          "source_url": "https://www.linkedin.com/in/heather-reece"
+        },
+        {
+          "full_name": "Christine Rivera",
+          "role_hint": "Agilent Technologies",
+          "source_title": "Christine Rivera - Agilent Technologies | LinkedIn",
+          "source_snippet": "... sales professional graduated from Kent State University. Agilent President's Club winner ... Languages. Spanish. -. Websites. Company Website: www.agilent.com.",
+          "source_url": "https://www.linkedin.com/in/christine-rivera-0052424b"
+        }
+      ]
+    },
+    "canpack.com": {
+      "company_domain": "canpack.com",
+      "seed_url": "https://www.canpack.com/contact-details/",
+      "person_email_samples": [
+        "marta.kopcik@canpack.com"
+      ],
+      "learned_email_patterns_ranked": [],
+      "people_candidates": []
+    }
+  },
+  "generated_leads": [],
+  "total_google_custom_search_requests": 95,
+  "total_zerobounce_validations": 15
+}
